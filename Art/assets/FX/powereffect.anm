@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AnimationData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <animation>
+    <animationList>
+      <Animation>
+        <animationOrder>
+          <int>176</int>
+          <int>177</int>
+          <int>178</int>
+          <int>179</int>
+        </animationOrder>
+        <name>Cycle Ball</name>
+        <speed>4</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>36</int>
+          <int>37</int>
+          <int>38</int>
+          <int>39</int>
+        </animationOrder>
+        <name>Curling Ball</name>
+        <speed>4</speed>
+      </Animation>
+    </animationList>
+    <width>32</width>
+    <height>32</height>
+    <gridX>20</gridX>
+    <gridY>16</gridY>
+  </animation>
+  <texturePath>Textures\Purple Effect Bullet Impact Explosion 32x32.png</texturePath>
+</AnimationData>

@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AnimationData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <animation>
+    <animationList>
+      <Animation>
+        <animationOrder>
+          <int>0</int>
+          <int>1</int>
+          <int>2</int>
+          <int>3</int>
+          <int>4</int>
+          <int>5</int>
+          <int>6</int>
+          <int>7</int>
+          <int>8</int>
+          <int>9</int>
+        </animationOrder>
+        <name>Run Right</name>
+        <speed>5</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>0</int>
+          <int>1</int>
+          <int>2</int>
+          <int>3</int>
+          <int>4</int>
+          <int>5</int>
+          <int>6</int>
+          <int>7</int>
+          <int>8</int>
+          <int>9</int>
+        </animationOrder>
+        <name>Run Left</name>
+        <speed>5</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>10</int>
+          <int>11</int>
+          <int>12</int>
+          <int>13</int>
+          <int>14</int>
+        </animationOrder>
+        <name>Idle Right</name>
+        <speed>10</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>10</int>
+          <int>11</int>
+          <int>12</int>
+          <int>13</int>
+          <int>14</int>
+        </animationOrder>
+        <name>Idle Left</name>
+        <speed>10</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>21</int>
+          <int>22</int>
+          <int>23</int>
+          <int>24</int>
+        </animationOrder>
+        <name>Jump Right</name>
+        <speed>8</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>22</int>
+          <int>23</int>
+          <int>24</int>
+        </animationOrder>
+        <name>While Jump Right</name>
+        <speed>8</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>21</int>
+          <int>22</int>
+          <int>23</int>
+          <int>24</int>
+        </animationOrder>
+        <name>Jump Left</name>
+        <speed>8</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>22</int>
+          <int>23</int>
+          <int>24</int>
+        </animationOrder>
+        <name>While Jump Left</name>
+        <speed>8</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>17</int>
+          <int>18</int>
+          <int>19</int>
+        </animationOrder>
+        <name>Jump Fire Right</name>
+        <speed>8</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>17</int>
+          <int>18</int>
+          <int>19</int>
+        </animationOrder>
+        <name>Jump Fire Left</name>
+        <speed>8</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>27</int>
+          <int>28</int>
+          <int>29</int>
+        </animationOrder>
+        <name>Stand Fire Right</name>
+        <speed>8</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>27</int>
+          <int>28</int>
+          <int>29</int>
+        </animationOrder>
+        <name>Stand Fire Left</name>
+        <speed>8</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>30</int>
+          <int>31</int>
+          <int>32</int>
+          <int>33</int>
+          <int>34</int>
+          <int>35</int>
+          <int>36</int>
+          <int>37</int>
+          <int>38</int>
+          <int>39</int>
+        </animationOrder>
+        <name>Run Fire Right</name>
+        <speed>5</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>30</int>
+          <int>31</int>
+          <int>32</int>
+          <int>33</int>
+          <int>34</int>
+          <int>35</int>
+          <int>36</int>
+          <int>37</int>
+          <int>38</int>
+          <int>39</int>
+        </animationOrder>
+        <name>Run Fire Left</name>
+        <speed>5</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>50</int>
+          <int>51</int>
+          <int>52</int>
+          <int>53</int>
+          <int>54</int>
+          <int>55</int>
+        </animationOrder>
+        <name>Pose One Right</name>
+        <speed>3</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>60</int>
+          <int>61</int>
+          <int>62</int>
+          <int>63</int>
+          <int>64</int>
+          <int>65</int>
+        </animationOrder>
+        <name>Pose Two Right</name>
+        <speed>3</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>70</int>
+          <int>71</int>
+          <int>72</int>
+          <int>73</int>
+          <int>74</int>
+          <int>75</int>
+        </animationOrder>
+        <name>Pose Three Right</name>
+        <speed>3</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>50</int>
+          <int>51</int>
+          <int>52</int>
+          <int>53</int>
+          <int>54</int>
+          <int>55</int>
+        </animationOrder>
+        <name>Pose One Left</name>
+        <speed>3</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>60</int>
+          <int>61</int>
+          <int>62</int>
+          <int>63</int>
+          <int>64</int>
+          <int>65</int>
+        </animationOrder>
+        <name>Pose Two Left</name>
+        <speed>3</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>70</int>
+          <int>71</int>
+          <int>72</int>
+          <int>73</int>
+          <int>74</int>
+          <int>75</int>
+        </animationOrder>
+        <name>Pose Three Left</name>
+        <speed>3</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>45</int>
+          <int>46</int>
+          <int>47</int>
+          <int>48</int>
+          <int>49</int>
+        </animationOrder>
+        <name>Hurt Right</name>
+        <speed>4</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>45</int>
+          <int>46</int>
+          <int>47</int>
+          <int>48</int>
+          <int>49</int>
+        </animationOrder>
+        <name>Hurt Left</name>
+        <speed>4</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>47</int>
+          <int>48</int>
+          <int>49</int>
+        </animationOrder>
+        <name>Hurt Two Right</name>
+        <speed>5</speed>
+      </Animation>
+      <Animation>
+        <animationOrder>
+          <int>47</int>
+          <int>48</int>
+          <int>49</int>
+        </animationOrder>
+        <name>Hurt Two Left</name>
+        <speed>5</speed>
+      </Animation>
+    </animationList>
+    <width>128</width>
+    <height>128</height>
+    <gridX>10</gridX>
+    <gridY>8</gridY>
+  </animation>
+  <texturePath>Textures\maincharsprite.png</texturePath>
+</AnimationData>
